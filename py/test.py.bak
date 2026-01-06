@@ -1,0 +1,9 @@
+class P:
+	def m1(self):
+		print("m1")
+class C(P):
+	def m2(self):
+		super().m1()
+		print("m2")
+c=C()
+c.m2()

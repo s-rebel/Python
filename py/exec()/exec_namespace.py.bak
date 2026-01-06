@@ -1,0 +1,7 @@
+code="""
+z=x+y
+"""
+x=10
+def m1():
+	y=20
+	exec(code,{"x":x,"y":y})

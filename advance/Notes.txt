@@ -1,0 +1,6 @@
+Decorator for Methods:
+
+1.Instance Method:No Decorator
+2.Class Method:Compulsory @classmethod
+3.Static Method:Optional @staticmethod
+Example:dmethods.py

@@ -1,0 +1,5 @@
+f1=open('miles.jpg','rb')
+f2=open('milestone.jpg','wb')
+bytes=f1.read()
+f2.write(bytes)
+print('New Image is Created')

@@ -1,0 +1,7 @@
+code="""
+z=x+y
+"""
+x=10
+y=20
+exec(code,{'x':x,'y':y})
+print(z)

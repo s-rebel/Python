@@ -1,0 +1,7 @@
+#Five Possibilities Related to except Block.
+
+except ZeroDivisionError:
+except ZeroDivisionError as msg:
+except(ZeroDivisionError,ValueError):
+except(ZeroDivisionError,ValueError) as msg:
+except:

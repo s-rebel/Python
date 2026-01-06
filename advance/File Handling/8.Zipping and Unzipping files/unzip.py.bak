@@ -1,0 +1,7 @@
+from zipfile import *
+f=ZipFile('files.zip','w',ZIP_DEPLATED)
+f.write('footballers.txt')
+f.write('bollywood.txt')
+f.write('cricketers.txt')
+f.close()
+print('files.zip created succeessfully')

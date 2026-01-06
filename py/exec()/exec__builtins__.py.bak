@@ -1,0 +1,3 @@
+code = """print(__builtins__)
+			"""
+exec(code,{})

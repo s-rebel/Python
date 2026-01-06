@@ -1,0 +1,5 @@
+[FrameInfo(frame=<frame at 0x00000260EA589530, file 'C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\demo.py', line 3, code getInfo>, filename='C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\demo.py', lineno=3, function='getInfo', code_context=['\tprint(inspect.stack())\n'], index=0), 
+
+FrameInfo(frame=<frame at 0x00000260EAE119A0, file 'C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\test2.py', line 3, code testf1>, filename='C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\test2.py', lineno=3, function='testf1', code_context=['\tgetInfo()\n'], index=0), 
+
+FrameInfo(frame=<frame at 0x00000260EA523E10, file 'C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\test2.py', line 4, code <module>>, filename='C:\\Users\\Rebel\\Desktop\\advance\\Logging in Python\\Advance\\test2.py', lineno=4, function='<module>', code_context=['testf1()\n'], index=0)]

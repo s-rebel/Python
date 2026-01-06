@@ -1,0 +1,5 @@
+l=list(range(21))
+print(l)
+a=(x**2 for x in l if x%2==0)
+print(a.__repr__)
+print(sum(a))

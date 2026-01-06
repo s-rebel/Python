@@ -1,0 +1,5 @@
+zen = "Flat is better than nested.\nSparse is better than dense.\n"
+x=zen.splitlines()
+y=zen.split("\n")
+print(x)
+print(y)

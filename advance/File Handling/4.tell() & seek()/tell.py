@@ -1,0 +1,6 @@
+f=open('acd.txt','r')
+print('The current cursor position:',f.tell())
+f.read(2)
+print('The current cursor position:',f.tell())
+f.read(7)
+print('The current cursor position:',f.tell())

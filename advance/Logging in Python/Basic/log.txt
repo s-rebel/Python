@@ -1,0 +1,11 @@
+WARNING:root:Warning msg
+ERROR:root:Error msg
+CRITICAL:root:critical msg
+WARNING:root:Warning msg by default
+ERROR:root:Error msg
+CRITICAL:root:critical msg
+DEBUG:root:Debug msg
+INFO:root:Info msg
+WARNING:root:Warning msg 
+ERROR:root:Error msg
+CRITICAL:root:critical msg
